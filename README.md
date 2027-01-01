@@ -25,6 +25,7 @@
 - **Edit history** — old entries can be edited or deleted, with history and restore.
 - **Account & sync** — Google sign-in is required; your ledger syncs to your own Google Drive app folder, works offline first, and comes back after reinstall or on another phone with the same account.
 - **Multiple businesses** — separate ledgers in one account.
+- **Employee access** — the owner can share a shop with employees (invite by Google email or a one-time join code). An employee signs in with their own Google account and can only add received/given and sale/purchase entries — no reports, no profit, no editing or deleting. Every entry shows who made it, and the owner can remove access any time.
 - **App lock** — PIN and fingerprint. Dark/light (auto or manual) and large text from Settings.
 - **All features open for everyone** — nothing locked behind a premium unlock.
 - **Bangla first** — choose Bangla or English on first open, change any time in Settings.
@@ -39,6 +40,10 @@ Nexa Khata is accounting only: no Bangla QR and no digital wallet.
   <img src="assets/readme/stock.png" alt="Stock" width="24%">
   <img src="assets/readme/tagada.png" alt="WhatsApp reminder account image" width="24%">
 </p>
+<p align="center">
+  <img src="assets/readme/employee-page.png" alt="Employee access" width="24%">
+  <img src="assets/readme/employee-home.png" alt="Employee limited home" width="24%">
+</p>
 
 ## Download
 
@@ -46,7 +51,7 @@ Nexa Khata is accounting only: no Bangla QR and no digital wallet.
 
 ## Privacy
 
-Your ledger is stored on your phone and synced to your own Google Drive app folder under your Google account. Nexa Software Hub does not receive your accounting data. If you send a problem report from the app, only the text you type (and the contact detail you choose to add) is sent.
+Your ledger is stored on your phone and synced to your own Google Drive app folder under your Google account. If the owner turns on employee access for a shop, that shop's ledger is also kept on the Nexa Software Hub server so the owner and approved employees can share it; only the owner and approved employees of that shop can reach it, and employees receive a limited copy without buy prices, profit, notes or cash data. If you send a problem report from the app, only the text you type (and the contact detail you choose to add) is sent.
 
 ---
 
