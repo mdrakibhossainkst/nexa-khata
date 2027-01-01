@@ -17,8 +17,8 @@
 
 - **Customers & suppliers** — separate ledgers, name required, phone and address optional, search by name, number or address.
 - **Received / Given in one tap** — big buttons, easy for everyone; receivable and payable at a glance.
-- **Daily sales, purchases and expenses** — with daily and monthly reports and profit calculation.
-- **Due reminders** — due dates with reminders, WhatsApp reminders with the balance, group reminders.
+- **Daily sales, purchases and expenses** — daily/monthly reports; net profit from product buy prices (sales − cost of goods − expenses).
+- **Due reminders** — due dates with reminders; WhatsApp reminders carry a generated account image (shop name/photo/mobile, customer, total due, last transactions) with the reminder text, and group reminders go one by one, each with their own image.
 - **Statements, memos and reports** — PDF/image share, print, Excel export.
 - **Stock** — quantity and value, low-stock warnings, barcode scanning.
 - **Cash check** — expected cash versus cash in hand at day end.
@@ -37,11 +37,12 @@ Nexa Khata is accounting only: no Bangla QR and no digital wallet.
   <img src="assets/readme/language.png" alt="Choose language" width="24%">
   <img src="assets/readme/login.png" alt="Sign in with Google" width="24%">
   <img src="assets/readme/stock.png" alt="Stock" width="24%">
+  <img src="assets/readme/tagada.png" alt="WhatsApp reminder account image" width="24%">
 </p>
 
 ## Download
 
-**Version 1.0.0 (Android)** — test build in preparation. The release will appear here when it is published.
+**Version 1.0.0 (Android)** — test build in preparation (split APKs per architecture plus a universal APK, so downloads stay small). The release will appear here when it is published.
 
 ## Privacy
 
