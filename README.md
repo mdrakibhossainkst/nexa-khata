@@ -15,18 +15,23 @@
 
 ## What it does
 
-- **Customers & suppliers** — separate ledgers, name required, phone and address optional, search by name, number or address.
+- **Customers & suppliers** — separate ledgers, name required, phone and address optional, search by name, number or address. Add from the phonebook, with photo, opening balance (জের) and date; coloured first-letter avatars and last-transaction time in the list, with filter, sorting and PDF download.
+- **Cashbox** — today's sales and current cash, today received/given, due collection and payments, cash sale/purchase, expenses and owner in/out, with cash matching.
+- **Accounts drawer** — sale/purchase, expense, due, cash and owner reports with day/month view, date stepping, details/received/given columns, totals, balance and PDF download.
+- **Delete & restore** — a customer or supplier can be deleted with all their entries (with confirmation) and restored any time from the deleted list; sync keeps every device in step.
+- **Business notes** — quick notes for the shop, from the home grid.
 - **Received / Given in one tap** — big buttons, easy for everyone; receivable and payable at a glance.
 - **Daily sales, purchases and expenses** — daily/monthly reports; net profit from product buy prices (sales − cost of goods − expenses).
 - **Due reminders** — due dates with reminders; WhatsApp reminders carry a generated account image (shop name/photo/mobile, customer, total due, last transactions) with the reminder text, and group reminders go one by one, each with their own image.
 - **Statements, memos and reports** — PDF/image share, print, Excel export.
 - **Stock** — quantity and value, low-stock warnings, barcode scanning.
 - **Cash check** — expected cash versus cash in hand at day end.
+- **Modern memo / receipt** — gradient shop header with shop photo, name, number and address; the same design in preview, share and PDF.
 - **Edit history** — old entries can be edited or deleted, with history and restore.
 - **Account & sync** — Google sign-in is required; your ledger syncs to your own Google Drive app folder, works offline first, and comes back after reinstall or on another phone with the same account.
 - **Multiple businesses** — separate ledgers in one account.
 - **Employee access** — the owner can share a shop with employees (invite by Google email or a one-time join code). An employee signs in with their own Google account and can only add received/given and sale/purchase entries — no reports, no profit, no editing or deleting. Every entry shows who made it, and the owner can remove access any time.
-- **App lock** — PIN and fingerprint. Dark/light (auto or manual) and large text from Settings.
+- **App lock** — PIN and fingerprint, asked again when you return to the app. Light theme by default, dark/auto and large text from Settings, plus decimal places in amounts and notification sound on/off.
 - **All features open for everyone** — nothing locked behind a premium unlock.
 - **Bangla first** — choose Bangla or English on first open, change any time in Settings.
 
@@ -43,6 +48,12 @@ Nexa Khata is accounting only: no Bangla QR and no digital wallet.
 <p align="center">
   <img src="assets/readme/employee-page.png" alt="Employee access" width="24%">
   <img src="assets/readme/employee-home.png" alt="Employee limited home" width="24%">
+</p>
+<p align="center">
+  <img src="assets/readme/cashbox.png" alt="Cashbox" width="24%">
+  <img src="assets/readme/party-form.png" alt="New customer or supplier" width="24%">
+  <img src="assets/readme/memo.png" alt="Memo / receipt" width="24%">
+  <img src="assets/readme/language-dark.png" alt="Choose language, dark theme" width="24%">
 </p>
 
 ## Download
