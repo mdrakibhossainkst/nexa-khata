@@ -1,1 +1,70 @@
-# Nexa Khata
+<p align="center">
+  <img src="assets/logo.png" alt="Nexa Khata" width="128">
+</p>
+
+<h1 align="center">Nexa Khata</h1>
+<p align="center"><b>হিসাব থাকুক হাতের মুঠোয় — Your ledger, in your pocket.</b></p>
+<p align="center">Digital ledger for shopkeepers and small businesses: customers, suppliers, dues, sales, stock and reports — in Bangla and English, online and offline.</p>
+
+<p align="center">
+  <img src="assets/readme/splash.png" alt="Nexa Khata splash" width="24%">
+  <img src="assets/readme/home.png" alt="Nexa Khata home" width="24%">
+  <img src="assets/readme/customers.png" alt="Customers" width="24%">
+  <img src="assets/readme/reports.png" alt="Reports" width="24%">
+</p>
+
+## What it does
+
+- **Customers & suppliers** — separate ledgers, name required, phone and address optional, search by name, number or address.
+- **Received / Given in one tap** — big buttons, easy for everyone; receivable and payable at a glance.
+- **Daily sales, purchases and expenses** — with daily and monthly reports and profit calculation.
+- **Due reminders** — due dates with reminders, WhatsApp reminders with the balance, group reminders.
+- **Statements, memos and reports** — PDF/image share, print, Excel export.
+- **Stock** — quantity and value, low-stock warnings, barcode scanning.
+- **Cash check** — expected cash versus cash in hand at day end.
+- **Edit history** — old entries can be edited or deleted, with history and restore.
+- **Account & sync** — Google sign-in is required; your ledger syncs to your own Google Drive app folder, works offline first, and comes back after reinstall or on another phone with the same account.
+- **Multiple businesses** — separate ledgers in one account.
+- **App lock** — PIN and fingerprint. Dark/light (auto or manual) and large text from Settings.
+- **All features open for everyone** — nothing locked behind a premium unlock.
+- **Bangla first** — choose Bangla or English on first open, change any time in Settings.
+
+Nexa Khata is accounting only: no Bangla QR and no digital wallet.
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/readme/language.png" alt="Choose language" width="24%">
+  <img src="assets/readme/login.png" alt="Sign in with Google" width="24%">
+  <img src="assets/readme/stock.png" alt="Stock" width="24%">
+</p>
+
+## Download
+
+**Version 1.0.0 (Android)** — test build in preparation. The release will appear here when it is published.
+
+## Privacy
+
+Your ledger is stored on your phone and synced to your own Google Drive app folder under your Google account. Nexa Software Hub does not receive your accounting data. If you send a problem report from the app, only the text you type (and the contact detail you choose to add) is sent.
+
+---
+
+<p align="center">
+  <a href="https://nexasoftwarehub.pages.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/nexa-software-hub-dark.svg">
+      <img src="assets/nexa-software-hub-light.svg" alt="Nexa Software Hub" height="44">
+    </picture>
+  </a>
+</p>
+<p align="center"><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a> — Making everyday work easier.</p>
+
+<p align="center">
+  <img src="assets/developer.png" alt="Md. Rakib Hossain" width="96">
+  <br>
+  <b>Developed by Md. Rakib Hossain</b>
+  <br>
+  Founder &amp; CEO, Nexa Software Hub
+</p>
+
+<p align="center">© 2027 Md. Rakib Hossain. All rights reserved.</p>
