@@ -6,9 +6,6 @@
 <p align="center"><b>হিসাব থাকুক হাতের মুঠোয় — Your ledger, in your pocket.</b></p>
 <p align="center">Digital ledger for shopkeepers and small businesses: customers, suppliers, dues, sales, stock and reports — in Bangla and English, online and offline.</p>
 <p align="center"><b>Website: <a href="https://nexakhata.pages.dev/">nexakhata.pages.dev</a></b></p>
-<p align="center"><b>Website: <a href="https://nexakhata.pages.dev/">nexakhata.pages.dev</a></b></p>
-<p align="center"><b>Website: <a href="https://nexakhata.pages.dev/">nexakhata.pages.dev</a></b></p>
-<p align="center"><b>Website: <a href="https://nexakhata.pages.dev/">nexakhata.pages.dev</a></b></p>
 
 <p align="center">
   <img src="assets/readme/splash.png" alt="Nexa Khata splash" width="24%">
@@ -24,7 +21,7 @@
 - **Accounts drawer** — sale/purchase, expense, due, cash and owner reports with day/month view, date stepping, details/received/given columns, totals, balance and PDF download.
 - **Delete & restore** — a customer or supplier can be deleted with all their entries (with confirmation) and restored any time from the deleted list; sync keeps every device in step.
 - **Business notes** — quick notes for the shop, from the home grid.
-- **Received / Given in one tap** — big buttons, easy for everyone; receivable and payable at a glance.
+- **Customers & suppliers tab** — add, remove and the full list in one place, with a labelled add button; receivable and payable at a glance on Home.
 - **Daily sales, purchases and expenses** — daily/monthly reports; net profit from product buy prices (sales − cost of goods − expenses).
 - **Due reminders** — due dates with reminders; WhatsApp reminders carry a generated account image (shop name/photo/mobile, customer, total due, last transactions) with the reminder text, and group reminders go one by one, each with their own image.
 - **Statements, memos and reports** — PDF/image share, print, Excel export.
@@ -64,9 +61,18 @@ Nexa Khata is accounting only: no Bangla QR and no digital wallet.
   <img src="assets/readme/language-dark.png" alt="Choose language, dark theme" width="24%">
 </p>
 
+## What's new in 1.0.1
+
+- Cleaner home screen; employee access lives in the menu admin dashboard
+- Customer page rebuilt like a shortcut: given/sale and received boxes, note, date, photo, one confirm; three-dot edit/delete
+- Phone numbers in English digits; a single WhatsApp due-reminder button
+- Proper cashbox matching using your phone keyboard; shop name auto-sizes to one line
+- Bigger popups, instant logout, account delete without an email picker
+- A removed employee is signed out and the shop data is removed from their phone
+
 ## Download
 
-**Version 1.0.0 (Android)** — download from the website: [nexakhata.pages.dev](https://nexakhata.pages.dev/) (split APKs per architecture plus a universal APK, so downloads stay small).
+**Version 1.0.1 (Android)** — download from the website: [nexakhata.pages.dev](https://nexakhata.pages.dev/) (split APKs per architecture plus a universal APK, so downloads stay small).
 
 ## Privacy
 
