@@ -5,6 +5,10 @@
 <h1 align="center">Nexa Khata</h1>
 <p align="center"><b>হিসাব থাকুক হাতের মুঠোয় — Your ledger, in your pocket.</b></p>
 <p align="center">Digital ledger for shopkeepers and small businesses: customers, suppliers, dues, sales, stock and reports — in Bangla and English, online and offline.</p>
+<p align="center"><b>Website: <a href="https://nexakhata.pages.dev/">nexakhata.pages.dev</a></b></p>
+<p align="center"><b>Website: <a href="https://nexakhata.pages.dev/">nexakhata.pages.dev</a></b></p>
+<p align="center"><b>Website: <a href="https://nexakhata.pages.dev/">nexakhata.pages.dev</a></b></p>
+<p align="center"><b>Website: <a href="https://nexakhata.pages.dev/">nexakhata.pages.dev</a></b></p>
 
 <p align="center">
   <img src="assets/readme/splash.png" alt="Nexa Khata splash" width="24%">
@@ -46,6 +50,10 @@ Nexa Khata is accounting only: no Bangla QR and no digital wallet.
   <img src="assets/readme/tagada.png" alt="WhatsApp reminder account image" width="24%">
 </p>
 <p align="center">
+  <img src="assets/readme/role.png" alt="Owner or employee account" width="24%">
+  <img src="assets/readme/role.png" alt="Owner or employee account" width="24%">
+  <img src="assets/readme/role.png" alt="Owner or employee account" width="24%">
+  <img src="assets/readme/role.png" alt="Owner or employee account" width="24%">
   <img src="assets/readme/employee-page.png" alt="Employee access" width="24%">
   <img src="assets/readme/employee-home.png" alt="Employee limited home" width="24%">
 </p>
@@ -58,7 +66,7 @@ Nexa Khata is accounting only: no Bangla QR and no digital wallet.
 
 ## Download
 
-**Version 1.0.0 (Android)** — test build in preparation (split APKs per architecture plus a universal APK, so downloads stay small). The release will appear here when it is published.
+**Version 1.0.0 (Android)** — download from the website: [nexakhata.pages.dev](https://nexakhata.pages.dev/) (split APKs per architecture plus a universal APK, so downloads stay small).
 
 ## Privacy
 
